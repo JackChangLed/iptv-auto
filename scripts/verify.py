@@ -56,20 +56,31 @@ def main():
             pending = None
 
     print(f"[verify] total entries: {len(entries)}")
-    # 取前 5 个不同分组各第 1 条（不足再从其余里补）
     picks = []
-    seen_groups = set()
-    for e in entries:
-        if e["group"] not in seen_groups:
-            picks.append(e)
-            seen_groups.add(e["group"])
-        if len(picks) >= 5:
-            break
-    for e in entries:
-        if len(picks) >= 5:
-            break
-        if e not in picks:
-            picks.append(e)
+    stats_path = os.path.join(ROOT, "out", "stats.json")
+    if os.path.exists(stats_path):
+        try:
+            import json
+            st = json.load(open(stats_path, encoding="utf-8"))
+            for s in st.get("sample_check", []):
+                picks.append({"group": s.get("cat", ""), "name": s.get("channel", ""),
+                              "url": s.get("url", "")})
+        except Exception as e:
+            print(f"[verify] stats.json unreadable: {e}")
+    if not picks:
+        # 取前 5 个不同分组各第 1 条（不足再从其余里补）
+        seen_groups = set()
+        for e in entries:
+            if e["group"] not in seen_groups:
+                picks.append(e)
+                seen_groups.add(e["group"])
+            if len(picks) >= 5:
+                break
+        for e in entries:
+            if len(picks) >= 5:
+                break
+            if e not in picks:
+                picks.append(e)
 
     failed = 0
     for e in picks:
