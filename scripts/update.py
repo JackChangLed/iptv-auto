@@ -730,11 +730,15 @@ def main() -> int:
 
     seed_cids = set(channels.keys())
 
-    # 个别新频道的分类以规范 ID 为准（避免英文名来源先出现时归错组）
+    # 个别新频道的分类/展示名以规范 ID 为准（避免英文名来源先出现时归错组或显示成英文）
     known_new_cat = {
         "now新闻台": "香港热门", "hoytv76": "香港热门", "hoy资讯台": "香港热门",
         "港台电视33": "香港热门", "港台电视34": "香港热门", "港台电视35": "香港热门",
         "viutv6": "香港热门",
+    }
+    known_new_display = {
+        "CCTV风云剧场": "CCTV 风云剧场",
+        "now新闻台": "Now 新闻台",
     }
 
     # 再把所有候选归类（新频道加入）
@@ -742,7 +746,9 @@ def main() -> int:
         cid = c["cid"]
         if cid not in channels:
             cat = known_new_cat.get(cid) or category_of(c["name"], c.get("group", ""))
-            register(cid, c["name"], cat, seed=False)
+            ch_new = register(cid, c["name"], cat, seed=False)
+            if cid in known_new_display:
+                ch_new["display"] = known_new_display[cid]
         c["cat"] = channels[cid]["cat"]
 
     # ---- 6. 选择线路 ----
