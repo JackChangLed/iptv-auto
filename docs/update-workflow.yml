@@ -28,6 +28,12 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+        continue-on-error: true
+        with:
+          enablement: true
+
       - name: Generate playlist (fetch + probe + EPG + logos)
         run: python3 scripts/update.py
 
@@ -54,6 +60,7 @@ jobs:
   deploy:
     needs: update
     runs-on: ubuntu-latest
+    continue-on-error: true
     permissions:
       pages: write
       id-token: write
