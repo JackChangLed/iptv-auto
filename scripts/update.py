@@ -600,19 +600,26 @@ def main() -> int:
         raw_entries.append(e)
 
     for name, url in REMOTE_SOURCES:
-        try:
-            text = fetch_text(url, timeout=25)
-            entries = parse_m3u(text, name)
-            kept = [e for e in entries if accept_entry(e, name)]
-            for e in kept:
-                e["seed"] = False
-                raw_entries.append(e)
-            source_report[name] = {"ok": True, "url": url, "entries": len(entries),
-                                   "kept": len(kept)}
-        except Exception as e:
+        last_err = None
+        for attempt in range(1, 4):
+            try:
+                text = fetch_text(url, timeout=30)
+                entries = parse_m3u(text, name)
+                kept = [e for e in entries if accept_entry(e, name)]
+                for e in kept:
+                    e["seed"] = False
+                    raw_entries.append(e)
+                source_report[name] = {"ok": True, "url": url, "entries": len(entries),
+                                       "kept": len(kept), "attempts": attempt}
+                break
+            except Exception as e:
+                last_err = e
+                if attempt < 3:
+                    time.sleep(2 * attempt)
+        else:
             source_report[name] = {"ok": False, "url": url,
-                                   "error": f"{type(e).__name__}: {e}"}
-            print(f"[warn] source {name} failed: {type(e).__name__}: {e}")
+                                   "error": f"{type(last_err).__name__}: {last_err}"}
+            print(f"[warn] source {name} failed after 3 attempts: {type(last_err).__name__}: {last_err}")
 
     # 种子条目不需要 group 过滤
     for e in raw_entries:
