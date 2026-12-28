@@ -4,10 +4,10 @@
 
 ## 订阅地址
 
-- **GitHub Pages（推荐）**：`https://jackchangled.github.io/iptv-auto/iptv-live.m3u`
-- **GitHub Raw 备用**：`https://raw.githubusercontent.com/JackChangLed/iptv-auto/main/out/iptv-live.m3u`
+- **GitHub Raw（当前可用）**：`https://raw.githubusercontent.com/JackChangLed/iptv-auto/main/out/iptv-live.m3u`
+- **GitHub Pages（需先在仓库 Settings → Pages → Source 选 GitHub Actions 启用）**：`https://jackchangled.github.io/iptv-auto/iptv-live.m3u`
 - **EPG**：`https://epg.112114.xyz/pp.xml.gz`（已写入 M3U 头部 `url-tvg`）
-- 统计页：`https://jackchangled.github.io/iptv-auto/`
+- 统计页（Pages 启用后）：`https://jackchangled.github.io/iptv-auto/`；raw 版统计：`https://raw.githubusercontent.com/JackChangLed/iptv-auto/main/out/stats.json`
 
 ## 特点
 
@@ -16,12 +16,13 @@
 - 每个频道最多 4 条线路（优先不同主机），线路名带 `备用N`。
 - 只保留纯 HLS：并发实测 HTTP 200/206 + 正文以 `#EXTM3U` 开头，过滤 `#EXT-X-ENDLIST` 点播/占位流与广告占位名。
 - 头部写入 `url-tvg` / `x-tvg-url`（实测 200 且含 CCTV、翡翠台等中文节目），每条频道带 `tvg-id` / `tvg-name` / `tvg-logo`，台标逐个校验，失效时回退 `epg.112114.xyz/logo/{频道}.png`。
+  - 注：112114 EPG 数据源自身缺少 `CCTV1` 的节目单，其余 CCTV / 卫视 / 翡翠台 / 澳视系可对上 `tvg-id`。
 - 用户种子 `seeds/user-seed.m3u`（239 条 / 115 频道，在家里 iStoreOS 实测）优先保留；海外机房测不到的种子线路，每频道实测不足 2 条时用原种子线路托底。
 
 ## 数据来源
 
 - `seeds/user-seed.m3u`：用户实测种子（115 频道 / 239 条）
-- 公开源（均为活跃维护、实测 HTTP 200）：
+- 公开源（均为活跃维护、实测 HTTP 200，拉取失败自动重试 3 次）：
   - `iptv-zb-zy`：`ANOKO1122/iptv-zb-zy` → `output/ipv4/result.m3u`
   - `siumiu-hk`：siumiu1968 的 `hk_channels_merged_v2.m3u` Gist
   - `cs3306/IPTV-Sources` → `data/output/iptv_collection.m3u`（只取央视/卫视/港澳台分组）
