@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-31T09:15:43+08:00",
-  "duration_s": 57.9,
+  "updated_at": "2027-01-01T09:31:45+08:00",
+  "duration_s": 61.3,
   "repo": "JackChangLed/iptv-auto",
   "epg_url": "https://epg.112114.xyz/pp.xml.gz",
   "epg_check": {
     "url": "https://epg.112114.xyz/pp.xml.gz",
     "ok": true,
     "status": 200,
-    "channels": 528,
+    "channels": 487,
     "has_cctv": true,
     "has_jade": true,
-    "programmes": 18884,
+    "programmes": 17330,
     "error": null
   },
   "sources": {
@@ -21,8 +21,8 @@
     "iptv-zb-zy": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/ANOKO1122/iptv-zb-zy/master/output/ipv4/result.m3u",
-      "entries": 137,
-      "kept": 135,
+      "entries": 135,
+      "kept": 133,
       "attempts": 1
     },
     "siumiu-hk": {
@@ -35,8 +35,8 @@
     "cs3306": {
       "ok": true,
       "url": "https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u",
-      "entries": 6830,
-      "kept": 80,
+      "entries": 7642,
+      "kept": 72,
       "attempts": 1
     },
     "xjey-hk": {
@@ -48,30 +48,30 @@
     }
   },
   "pre_filtered": {},
-  "candidates_total": 425,
+  "candidates_total": 418,
   "candidates_seed": 239,
-  "probe_alive": 322,
-  "probe_dead": 103,
-  "probe_alive_seed": 231,
-  "probe_alive_new": 91,
-  "total_lines": 301,
-  "total_channels": 132,
-  "verified_lines": 299,
-  "unverified_seed_lines": 2,
+  "probe_alive": 307,
+  "probe_dead": 111,
+  "probe_alive_seed": 227,
+  "probe_alive_new": 80,
+  "total_lines": 291,
+  "total_channels": 126,
+  "verified_lines": 287,
+  "unverified_seed_lines": 4,
   "seed_baseline": {
     "lines": 239,
     "channels": 115
   },
   "categories": {
     "香港热门": {
-      "lines": 38,
-      "verified_lines": 37,
+      "lines": 37,
+      "verified_lines": 34,
       "channels": 14
     },
     "台湾频道": {
-      "lines": 27,
-      "verified_lines": 26,
-      "channels": 20
+      "lines": 25,
+      "verified_lines": 25,
+      "channels": 19
     },
     "澳门频道": {
       "lines": 4,
@@ -84,9 +84,9 @@
       "channels": 3
     },
     "央视频道": {
-      "lines": 97,
-      "verified_lines": 97,
-      "channels": 40
+      "lines": 90,
+      "verified_lines": 90,
+      "channels": 35
     },
     "卫视频道": {
       "lines": 106,
@@ -95,14 +95,14 @@
     },
     "其他频道": {
       "lines": 19,
-      "verified_lines": 19,
+      "verified_lines": 18,
       "channels": 15
     }
   },
   "logos": {
-    "unique_checked": 180,
-    "ok": 158,
-    "channels_fallback_checked": 12,
+    "unique_checked": 175,
+    "ok": 154,
+    "channels_fallback_checked": 11,
     "channels_without_logo": 5
   },
   "sample_check": [
@@ -113,7 +113,7 @@
       "ok": true,
       "status": 200,
       "hls": true,
-      "ms": 50,
+      "ms": 314,
       "err": null
     },
     {
@@ -123,7 +123,7 @@
       "ok": true,
       "status": 206,
       "hls": true,
-      "ms": 331,
+      "ms": 385,
       "err": null
     },
     {
@@ -133,7 +133,7 @@
       "ok": true,
       "status": 200,
       "hls": true,
-      "ms": 72,
+      "ms": 76,
       "err": null
     },
     {
@@ -143,7 +143,7 @@
       "ok": true,
       "status": 200,
       "hls": true,
-      "ms": 105,
+      "ms": 51,
       "err": null
     },
     {
@@ -153,7 +153,7 @@
       "ok": true,
       "status": 206,
       "hls": true,
-      "ms": 229,
+      "ms": 128,
       "err": null
     }
   ],
@@ -171,7 +171,7 @@
       "category": "香港热门",
       "epg_id": "华丽翡翠台",
       "lines": 2,
-      "verified_lines": 2,
+      "verified_lines": 1,
       "logo": "https://www.xn--rgv465a.top/tvlogo/华丽翡翠台.png"
     },
     {
@@ -203,7 +203,7 @@
       "category": "香港热门",
       "epg_id": "TVB星河",
       "lines": 2,
-      "verified_lines": 2,
+      "verified_lines": 0,
       "logo": "https://epg.pw/media/images/channel/2018/03/13/large/20180313203118850563_68.jpg"
     },
     {
@@ -227,7 +227,7 @@
       "category": "香港热门",
       "epg_id": "HOY TV 78",
       "lines": 2,
-      "verified_lines": 1,
+      "verified_lines": 2,
       "logo": "https://i.imgur.com/LNokYLQ.png"
     },
     {
@@ -236,15 +236,15 @@
       "epg_id": "港台电视31",
       "lines": 4,
       "verified_lines": 4,
-      "logo": "https://www.xn--rgv465a.top/tvlogo/港台电视31.png"
+      "logo": "https://i.imgur.com/kf818kM.png"
     },
     {
       "name": "港台電視32",
       "category": "香港热门",
       "epg_id": "港台电视32",
-      "lines": 3,
-      "verified_lines": 3,
-      "logo": "https://www.xn--rgv465a.top/tvlogo/港台电视32.png"
+      "lines": 2,
+      "verified_lines": 2,
+      "logo": "https://i.imgur.com/MXLuUoU.png"
     },
     {
       "name": "TVB娱乐新闻台",
@@ -306,8 +306,8 @@
       "name": "民視新聞台",
       "category": "台湾频道",
       "epg_id": "民视新闻台",
-      "lines": 3,
-      "verified_lines": 3,
+      "lines": 2,
+      "verified_lines": 2,
       "logo": "https://epg.112114.xyz/logo/民视.png"
     },
     {
@@ -347,7 +347,7 @@
       "category": "台湾频道",
       "epg_id": "公视",
       "lines": 1,
-      "verified_lines": 0,
+      "verified_lines": 1,
       "logo": "https://epg.112114.xyz/logo/公视.png"
     },
     {
@@ -421,14 +421,6 @@
       "lines": 1,
       "verified_lines": 1,
       "logo": "https://www.xn--rgv465a.top/tvlogo/大立电视台.png"
-    },
-    {
-      "name": "唯心电视",
-      "category": "台湾频道",
-      "epg_id": "唯心电视",
-      "lines": 1,
-      "verified_lines": 1,
-      "logo": "https://epg.112114.xyz/logo/%E5%94%AF%E5%BF%83%E7%94%B5%E8%A7%86.png"
     },
     {
       "name": "澳視澳門",
@@ -514,8 +506,8 @@
       "name": "CCTV-5 体育",
       "category": "央视频道",
       "epg_id": "CCTV5",
-      "lines": 3,
-      "verified_lines": 3,
+      "lines": 2,
+      "verified_lines": 2,
       "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-5.png"
     },
     {
@@ -626,8 +618,8 @@
       "name": "CCTV-4K",
       "category": "央视频道",
       "epg_id": "CCTV4K",
-      "lines": 2,
-      "verified_lines": 2,
+      "lines": 1,
+      "verified_lines": 1,
       "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-4.png"
     },
     {
@@ -641,7 +633,7 @@
     {
       "name": "CGTN 法语",
       "category": "央视频道",
-      "epg_id": "CGTN法语",
+      "epg_id": "CGTN 法语",
       "lines": 1,
       "verified_lines": 1,
       "logo": "https://i.imgur.com/BwhledK.png"
@@ -665,7 +657,7 @@
     {
       "name": "CGTN 俄语",
       "category": "央视频道",
-      "epg_id": "CGTN俄语",
+      "epg_id": "CGTN 俄语",
       "lines": 1,
       "verified_lines": 1,
       "logo": "https://i.imgur.com/nDWkCmL.png"
@@ -751,52 +743,12 @@
       "logo": "https://i.imgur.com/rEttkKm.png"
     },
     {
-      "name": "文化精品",
-      "category": "央视频道",
-      "epg_id": "文化精品",
-      "lines": 1,
-      "verified_lines": 1,
-      "logo": "https://live.fanmingming.com/tv/文化精品.png"
-    },
-    {
       "name": "央视台球",
       "category": "央视频道",
       "epg_id": "央视台球",
       "lines": 1,
       "verified_lines": 1,
-      "logo": "https://live.fanmingming.com/tv/央视台球.png"
-    },
-    {
-      "name": "高尔夫网球",
-      "category": "央视频道",
-      "epg_id": "高尔夫网球",
-      "lines": 1,
-      "verified_lines": 1,
-      "logo": "https://live.fanmingming.com/tv/央视高网.png"
-    },
-    {
-      "name": "女性时尚",
-      "category": "央视频道",
-      "epg_id": "女性时尚",
-      "lines": 1,
-      "verified_lines": 1,
-      "logo": "https://live.fanmingming.com/tv/女性时尚.png"
-    },
-    {
-      "name": "风云足球",
-      "category": "央视频道",
-      "epg_id": "风云足球",
-      "lines": 1,
-      "verified_lines": 1,
-      "logo": "https://live.fanmingming.com/tv/风云足球.png"
-    },
-    {
-      "name": "电视指南",
-      "category": "央视频道",
-      "epg_id": "电视指南",
-      "lines": 1,
-      "verified_lines": 1,
-      "logo": "https://live.fanmingming.com/tv/电视指南.png"
+      "logo": "https://www.xn--rgv465a.top/tvlogo/央视台球.png"
     },
     {
       "name": "湖南卫视",
@@ -826,8 +778,8 @@
       "name": "东方卫视",
       "category": "卫视频道",
       "epg_id": "东方卫视",
-      "lines": 4,
-      "verified_lines": 4,
+      "lines": 3,
+      "verified_lines": 3,
       "logo": "https://www.xn--rgv465a.top/tvlogo/东方卫视.png"
     },
     {
@@ -874,8 +826,8 @@
       "name": "山东卫视",
       "category": "卫视频道",
       "epg_id": "山东卫视",
-      "lines": 3,
-      "verified_lines": 3,
+      "lines": 4,
+      "verified_lines": 4,
       "logo": "https://www.xn--rgv465a.top/tvlogo/山东卫视.png"
     },
     {
@@ -890,8 +842,8 @@
       "name": "湖北卫视",
       "category": "卫视频道",
       "epg_id": "湖北卫视",
-      "lines": 2,
-      "verified_lines": 2,
+      "lines": 3,
+      "verified_lines": 3,
       "logo": "https://www.xn--rgv465a.top/tvlogo/湖北卫视.png"
     },
     {
@@ -906,8 +858,8 @@
       "name": "安徽卫视",
       "category": "卫视频道",
       "epg_id": "安徽卫视",
-      "lines": 3,
-      "verified_lines": 3,
+      "lines": 4,
+      "verified_lines": 4,
       "logo": "https://live.fanmingming.cn/tv/安徽卫视.png"
     },
     {
@@ -978,8 +930,8 @@
       "name": "云南卫视",
       "category": "卫视频道",
       "epg_id": "云南卫视",
-      "lines": 4,
-      "verified_lines": 4,
+      "lines": 3,
+      "verified_lines": 3,
       "logo": "https://live.fanmingming.cn/tv/云南卫视.png"
     },
     {
@@ -1026,8 +978,8 @@
       "name": "新疆卫视",
       "category": "卫视频道",
       "epg_id": "新疆卫视",
-      "lines": 4,
-      "verified_lines": 4,
+      "lines": 3,
+      "verified_lines": 3,
       "logo": "https://www.xn--rgv465a.top/tvlogo/新疆卫视.png"
     },
     {
@@ -1155,7 +1107,7 @@
       "category": "其他频道",
       "epg_id": "Nova TV Brașov",
       "lines": 1,
-      "verified_lines": 1,
+      "verified_lines": 0,
       "logo": "https://i.imgur.com/33Vn0Ij.png"
     },
     {
